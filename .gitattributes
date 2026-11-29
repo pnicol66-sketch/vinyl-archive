@@ -1,0 +1,3 @@
+# The hooks are run by sh. Checked out with CRLF, the shebang line ends in a
+# carriage return and the hook dies with a "bad interpreter" error, so pin them to LF.
+hooks/* text eol=lf

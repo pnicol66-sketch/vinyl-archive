@@ -1,0 +1,27 @@
+#!/bin/sh
+# vinylcurator.net - runs before every commit.
+#
+# Hooks don't travel with a clone, so these are the master copies. Install them
+# once per clone with:
+#   git config core.hooksPath hooks
+#
+# The staged hand-written files are checked by tools/scan-public-diff.py in the
+# private repo beside this one (vinyl-curator-script). What it looks for lives
+# there, never here. With no private repo beside this clone, no hand-written
+# file is committed. The built pages (albums/, the index pages, collection.json,
+# sitemap.xml) stay with build.ps1's own guard, so the unattended publish never
+# waits on the private repo.
+
+top=$(git rev-parse --show-toplevel) || exit 1
+changed=$(git diff --cached --name-only --diff-filter=ACMR)
+hand=$(printf '%s\n' "$changed" | grep -Ev '^(albums|available|sold|about|catalogue|client-collection|reports)/|^(collection\.json|sitemap\.xml|index\.html)$')
+[ -n "$hand" ] || exit 0
+
+checker="$top/../vinyl-curator-script/tools/scan-public-diff.py"
+if [ ! -f "$checker" ]; then
+  echo "pre-commit: $checker is not beside this clone - clone vinyl-curator-script beside it, then commit again" >&2
+  exit 1
+fi
+python "$checker" --staged "$top" --name vinyl-archive || exit 1
+
+exit 0

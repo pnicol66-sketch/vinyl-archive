@@ -1,0 +1,23 @@
+#!/bin/sh
+# vinylcurator.net - the commit message is checked by the same file as the
+# staged lines (see hooks/pre-commit). Install once per clone with:
+#   git config core.hooksPath hooks
+#
+# The unattended publish (build.ps1 -Push) writes one fixed message, which is
+# let through as it is, so a publish never waits on the private repo.
+
+body=$(grep -v '^#' "$1" | grep -v '^[[:space:]]*$')
+if [ "$(printf '%s\n' "$body" | wc -l)" -eq 1 ] &&
+   printf '%s\n' "$body" | grep -Eqx 'publish [0-9]{4}-[0-9]{2}-[0-9]{2} \(([0-9]+ albums|all tenants)\)'; then
+  exit 0
+fi
+
+top=$(git rev-parse --show-toplevel) || exit 1
+checker="$top/../vinyl-curator-script/tools/scan-public-diff.py"
+if [ ! -f "$checker" ]; then
+  echo "commit-msg: $checker is not beside this clone - clone vinyl-curator-script beside it, then commit again" >&2
+  exit 1
+fi
+python "$checker" --message "$1" || exit 1
+
+exit 0
