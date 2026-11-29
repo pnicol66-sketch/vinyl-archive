@@ -9,12 +9,12 @@
 # private repo beside this one (vinyl-curator-script). What it looks for lives
 # there, never here. With no private repo beside this clone, no hand-written
 # file is committed. The built pages (albums/, the index pages, collection.json,
-# sitemap.xml) stay with build.ps1's own guard, so the unattended publish never
-# waits on the private repo.
+# sitemap.xml, the build stamp build.json) stay with build.ps1's own guard, so the
+# unattended publish never waits on the private repo.
 
 top=$(git rev-parse --show-toplevel) || exit 1
 changed=$(git diff --cached --name-only --diff-filter=ACMR)
-hand=$(printf '%s\n' "$changed" | grep -Ev '^(albums|available|sold|about|catalogue|client-collection|reports)/|^(collection\.json|sitemap\.xml|index\.html)$')
+hand=$(printf '%s\n' "$changed" | grep -Ev '^(albums|available|sold|about|catalogue|client-collection|reports)/|^(collection\.json|sitemap\.xml|index\.html|build\.json)$')
 [ -n "$hand" ] || exit 0
 
 checker="$top/../vinyl-curator-script/tools/scan-public-diff.py"
