@@ -645,7 +645,9 @@ function Build-Nav([string]$current, [string]$root, [string]$albumTab) {
 # marks, checked the same way, so the guard costs no second walk of the
 # folders. Each entry carries $ScanCacheVersion; an entry written by an older
 # build (no names, no LP files, no album.json) is re-scanned once.
-$ScanCacheVersion = 2
+# Version 3 (2026-11-29, OI-275): the entry leaves a same-byte copy of a photo out and names two DIFFERENT files of one
+# photo (dups), so every folder is scanned once afresh.
+$ScanCacheVersion = 3
 $ScanCacheFile = Join-Path $Site '.foldercache.json'
 $ScanCache = @{}
 if ((Test-Path $ScanCacheFile) -and -not $Force -and -not $PlanFolder) {
@@ -852,6 +854,52 @@ function Read-RunoutFile($rfile, [string]$side) {
                             Side = $side; Text = $text; Unread = $unread }
 }
 
+# A photo file's MD5, read by its long-path form where the plain path fails (OI-220); '' when it cannot be read.
+function Get-ShotHash([string]$path) {
+  try { return [string](Get-FileHash -LiteralPath $path -Algorithm MD5 -ErrorAction Stop).Hash } catch {}
+  try { return [string](Get-FileHash -LiteralPath ('\\?\' + $path) -Algorithm MD5 -ErrorAction Stop).Hash } catch {}
+  return ''
+}
+
+# ONE PHOTO SHOWN ONCE (OI-275; the prevention scope's issue e). Drive for Desktop shows two Drive files of one name as
+# "name" and "name (1)" - a re-upload the phone app's name lookup could not see - and the site published both (measured
+# 2026-11-29: 11 such groups in 358 album folders, 7 of them photos). Files whose names differ only by that " (n)" are
+# one photo's: the plain name is kept (else the first), a copy with the same bytes (length, then MD5) is left out and
+# said so, and a copy whose bytes DIFFER is kept and named (dups), for the build's warnings.
+function Remove-ShotCopies($keep, $left, $dups) {
+  $groups = [ordered]@{}
+  foreach ($c in $keep) {
+    $base = [regex]::Replace([string]$c.Name, ' \(\d+\)(\.[^.]+)$', '$1')
+    if (-not $groups.Contains($base)) { $groups[$base] = New-Object System.Collections.Generic.List[object] }
+    $groups[$base].Add($c)
+  }
+  $out = New-Object System.Collections.Generic.List[object]
+  foreach ($base in $groups.Keys) {
+    $g = $groups[$base]
+    if ($g.Count -lt 2) { $out.Add($g[0]); continue }
+    $first = @($g | Where-Object { $_.Name -eq $base })[0]
+    if (-not $first) { $first = $g[0] }
+    $out.Add($first)
+    $fh = $null
+    foreach ($c in $g) {
+      if ($c -eq $first) { continue }
+      $same = $false
+      if ([long]$c.Length -eq [long]$first.Length) {
+        if ($null -eq $fh) { $fh = Get-ShotHash $first.Path }
+        $ch = Get-ShotHash $c.Path
+        $same = ($fh -ne '' -and $ch -eq $fh)
+      }
+      if ($same) {
+        $left.Add([pscustomobject]@{ Name = $c.Name; Why = ('the same bytes as ' + $first.Name + ' - one photo, shown once') })
+      } else {
+        $out.Add($c)
+        $dups.Add([pscustomobject]@{ Name = $c.Name; Of = $first.Name })
+      }
+    }
+  }
+  return ,$out
+}
+
 function Get-FolderScan([string]$folder) {
   if ($script:ScanCacheNew.ContainsKey($folder)) { return $script:ScanCacheNew[$folder] }
   $stamp = [string](Get-Item -LiteralPath $folder).LastWriteTimeUtc.Ticks
@@ -959,9 +1007,11 @@ function Get-FolderScan([string]$folder) {
     }
     $keep.Add($c)
   }
+  $dups = New-Object System.Collections.Generic.List[object]
+  $keep = Remove-ShotCopies $keep $left $dups
   $entry = [pscustomobject]@{ v = $ScanCacheVersion; stamp = $stamp; names = $names
                               files = @(Sort-Shots $keep.ToArray()); runouts = $runouts.ToArray(); album = $album
-                              left = $left.ToArray() }
+                              left = $left.ToArray(); dups = $dups.ToArray() }
   $script:ScanCacheNew[$folder] = $entry
   return $entry
 }
@@ -991,6 +1041,7 @@ if ($PlanFolder) {
     Write-Output ("{0,3}  {1}  [{2}]  <- {3}" -f $pi, $s.OutName, $s.Shot, $s.Name)
   }
   foreach ($l in @($plan.left)) { if ($l) { Write-Output ("left out: " + $l.Name + " - " + $l.Why) } }
+  foreach ($d in @($plan.dups)) { if ($d) { Write-Output ("two different files for one photo, both kept: " + $d.Of + " and " + $d.Name) } }
   if ($plan.album) {
     $pa = $plan.album
     Write-Output ("album.json: " + $(if ($pa.Unread) { 'could not be read' } else {
@@ -1807,6 +1858,9 @@ foreach ($album in $json.albums) {
     if ($scanOf.album -and $scanOf.album.Unread) {
       $warnings.Add("$($album.artist) - $($album.title): album.json in its photo folder could not be read, so its LP photos were placed without its disc marks this build (it is read again next build)")
     }
+    foreach ($d in @($scanOf.dups)) {
+      if ($d) { $warnings.Add("$($album.artist) - $($album.title): two different files for one photo in its folder ('$($d.Of)' and '$($d.Name)') - both shown; trash the wrong one in Drive") }
+    }
 
     # incremental manifest: "name|length|mtimeticks" per source file, plus a
     # cfg entry - changing sizes/quality/watermark rebuilds every photo.
@@ -2480,6 +2534,13 @@ $stale | ForEach-Object {
     Move-Item $_.FullName (Join-Path $hold $_.Name)
     $warnings.Add("Removed album staged in _removed\: $($_.Name) (no longer in the export)")
   }
+
+# ---------- the public build stamp ----------
+# build.json at the site's root (OI-275): the export this build published and its album count, so the sheet's daily
+# audit can tell a publish that went live from one that did not by the export's own stamp, not the page's day. No
+# method words (rule 24): a time, a count and a time.
+Write-Utf8 (Join-Path $OutRoot 'build.json') ((ConvertTo-Json ([ordered]@{
+  generated = [string]$json.generated; albums = [int]$built; built = [DateTime]::UtcNow.ToString('yyyy-MM-ddTHH:mm:ssZ') })) + "`n")
 
 # ---------- persist the folder scan cache, release the workers ----------
 # Only folders visited by this build are carried forward, so albums that leave
