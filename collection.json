@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-14T00:59:13.982Z",
+    "generated":  "2026-12-16T02:26:20.341Z",
     "site":  {
                  "title":  "Vinyl Curator",
                  "baseUrl":  "https://vinylcurator.net",
@@ -16149,6 +16149,171 @@
                        "slug":  "miles-davis-miles-in-the-sky",
                        "tab":  "Collection",
                        "fileUnder":  "Miles Davis"
+                   },
+                   {
+                       "artist":  "Bill Withers",
+                       "title":  "In Concert: Live at the BBC, 1974",
+                       "year":  "2026",
+                       "labelName":  "BBC / Legacy",
+                       "labelNumber":  "19802999621",
+                       "monoStereo":  "Stereo",
+                       "countryOfOrigin":  "US (pressed in the Czech Republic)",
+                       "format":  "LP, limited edition, Record Store Day Black Friday",
+                       "genre":  "Soul/Funk - Live",
+                       "speed":  "33 1/3 RPM",
+                       "producer":  "Stanley Dorfman",
+                       "composer":  "Bill Withers",
+                       "conductor":  "",
+                       "performerOrchestra":  "",
+                       "musicians":  "Bill Withers (guitar, vocals), John Barnes (piano), Fred Casey (drums), Melvin Dunlap (bass), Snuffy Walden (electric guitar)",
+                       "coverGrade":  "NM",
+                       "vinylGrade":  "NM",
+                       "matrix":  {
+                                      "a":  "321644E1/A 02632314 198029999621-A #2",
+                                      "b":  "321644E2/A 02649267 198029999621-B",
+                                      "c":  "",
+                                      "d":  ""
+                                  },
+                       "sides":  [
+                                     "1. Ain\u0027t No Sunshine\n2. Lonely Town, Lonely Street\n3. Grandma\u0027s Hands\n4. Use Me",
+                                     "1. Let Me In Your Life\n2. Lean On Me\n3. Harlem",
+                                     "",
+                                     ""
+                                 ],
+                       "albumStory":  "Bill Withers arrived at the BBC Television Centre in November 1973 at the height of his early-70s run, having already delivered the enormously successful \u0027Ain\u0027t No Sunshine\u0027, \u0027Lean On Me\u0027 and \u0027Use Me\u0027 in rapid succession on Sussex Records. Produced for broadcast by Stanley Dorfman, the performance is a stripped-down, intimate set built around Withers\u0027s acoustic guitar and plainspoken baritone, backed by a small combo rather than the fuller studio arrangements that had carried his hits on the radio. Withers had come to music late, after a decade in the Navy and factory work, and that grounded, unglamorous persona is audible throughout the set, which leans on the autobiographical songwriting - about his grandmother, about loneliness, about being used - that made him one of soul\u0027s most distinctive singer-songwriters rather than a conventional vocal stylist. The concert was broadcast on the BBC in May 1974, capturing Withers just before he moved from Sussex to Columbia Records and expanded his sound on subsequent albums. As a BBC in-concert recording it sits alongside the label\u0027s archive of early-70s American soul and singer-songwriter performances, valued for presenting a hit-laden catalogue in a spare, direct live setting. Withers would go on to record through the late 1970s before retiring from the music business in the early 1980s, and performances like this one have become touchstones for later reassessments of his catalogue as songwriting craft rather than hit-single product.",
+                       "lpNotes":  "2026 Record Store Day Black Friday pressing - custom BBC/Legacy label dated 2026, not an earlier issue.",
+                       "labelNotes":  "Both sides carry a custom label made for this title alone, with the album\u0027s own title lettering leading the design rather than a family layout, small boxed BBC lettering and a Legacy \u0027L\u0027 logo at the foot of each side, and the printed speed 33 1/3 RPM. Side 1 runs on a dark brown ground, Side 2 on a brown-to-coral gradient, both in white and orange print; neither label carries a deep groove, a flat-label design. The © and ℗ lines on the label read 2026, the earliest year a label of this design could exist. The labels print Stereo; the edition is mono. The record is a 2026 Record Store Day Black Friday pressing of the title, not an earlier or unofficial issue.",
+                       "fidelity":  "The recording is a 1973 BBC television studio session, mastered for this release by Mike Piacentini at Battery Studios in New York from the BBC\u0027s own tapes rather than from a contemporaneous commercial master. As a first-time vinyl issue of a broadcast performance, it has no earlier pressing to be judged against, and collector discussion of the title centers on the historical interest of hearing these songs performed live and acoustically rather than on competing mastering chains. This pressing, from GZ Media, is the only vinyl cut of the performance and therefore stands as the reference pressing for the title.",
+                       "generalNotes":  "Both labels carry a © and ℗ date of 2026, fixing this pressing no earlier than that year regardless of the vintage of the performance itself. The custom label design, matrix prefixes and laser-stamper codes in the runout are a 2020s GZ Media pressing, and the catalogue number and barcode belong to the US Record Store Day Black Friday 2026 edition of this title rather than the earlier unofficial 2025 pressing. The labels print Stereo; the edition is mono.",
+                       "vinylGradeSides":  [
+                                               "NM LIMITED EDITION ORIGINAL SLEEVE",
+                                               "NM LIMITED EDITION ORIGINAL SLEEVE",
+                                               "",
+                                               ""
+                                           ],
+                       "discogsListingUrl":  "",
+                       "ebayItemUrl":  "",
+                       "soldDate":  "",
+                       "variantChronology":  "2025 - US Outsider Records OUTS044, unofficial LP\n2026 - BBC/Legacy 19802999621, Record Store Day Black Friday  \u003c- this copy\n2026 - BBC/Legacy 19802999632, Record Store Day",
+                       "slug":  "bill-withers-bill-withers-in-concert",
+                       "tab":  "Collection",
+                       "fileUnder":  "Bill Withers"
+                   },
+                   {
+                       "artist":  "Blue Mitchell Quintet",
+                       "title":  "Out of the Blue",
+                       "year":  "2026",
+                       "labelName":  "Craft Recordings (Riverside Records label design)",
+                       "labelNumber":  "CR 01368",
+                       "monoStereo":  "Mono",
+                       "countryOfOrigin":  "US",
+                       "format":  "LP",
+                       "genre":  "Jazz - Hard Bop",
+                       "speed":  "33 1/3 RPM",
+                       "producer":  "Orrin Keepnews",
+                       "composer":  "",
+                       "conductor":  "",
+                       "performerOrchestra":  "",
+                       "musicians":  "Blue Mitchell (trumpet), Benny Golson (tenor sax), Wynton Kelly (piano), Sam Jones (bass, tracks 1 \u0026 3 side 1, track 1 side 2), Paul Chambers (bass, track 2 side 1, tracks 2 \u0026 3 side 2), Art Blakey (drums)",
+                       "coverGrade":  "NM",
+                       "vinylGrade":  "NM",
+                       "matrix":  {
+                                      "a":  "CR-01368-A STERLING RKS",
+                                      "b":  "CR-01368-B STERLING RKS",
+                                      "c":  "",
+                                      "d":  ""
+                                  },
+                       "sides":  [
+                                     "1. Blues On My Mind\n2. It Could Happen To You\n3. Boomerang",
+                                     "1. Sweet-Cakes\n2. Missing You\n3. When The Saints Go Marching In",
+                                     "",
+                                     ""
+                                 ],
+                       "albumStory":  "Out of the Blue was recorded in New York in December 1958 for Riverside, gathering trumpeter Blue Mitchell with tenor saxophonist Benny Golson, pianist Wynton Kelly, drummer Art Blakey, and a rotating bass chair split between Sam Jones and Paul Chambers. Mitchell, a Miami-born trumpeter who had worked his way through touring bands before settling in New York, was championed early by Cannonball Adderley, whose recommendation helped bring him to Riverside\u0027s roster as a promising new voice on the instrument. The date drew heavily on the same pool of musicians powering the Miles Davis sextet and the Jazz Messengers of the period, giving the session a tight, blowing-date intensity built around blues forms, standards, and a loose closing romp on \"When the Saints Go Marching In.\" Benny Golson, already an established composer and arranger for other Riverside sessions, contributed original material and sharpened the frontline interplay with Mitchell. The record stands as Mitchell\u0027s debut as a leader, launching a productive run of Riverside and Blue Note albums through the following decade and cementing his reputation as a lyrical, blues-rooted hard bop trumpeter. It has endured as a touchstone of late-1950s hard bop for its unpretentious swing, strong solo work from Golson and Kelly, and the driving support of Blakey, earning consistent praise from jazz collectors and critics as one of the more satisfying lesser-known leader dates of its era.",
+                       "lpNotes":  "2026 Craft Recordings Record Store Day Black Friday mono reissue (180g), jacket keeps its shrink - facsimile Riverside label, Sterling Sound AAA cut, Fidelity Record Pressing.",
+                       "labelNotes":  "The label is a blue ground with cream-silver print, a boxed reels-and-microphone logo at the top, RIVERSIDE in large serif capitals, LONG PLAYING / MICROGROOVE up the sides, and Bill Grauer Productions, New York City at the foot - a line-for-line copy of the original Riverside label design. The print block names ℗ 2026 \u0026 © 1959 Craft Recordings, A Concord Label Group Release, which places this label no earlier than 2026, decades after Riverside\u0027s own run (1959-1964) and after the various Japanese and Original Jazz Classics reissues that followed it. No deep groove ring is present on either side. The design is a modern facsimile pressing, not a period Riverside label, and it sits at the foot of the pressing hierarchy for this title regardless of how faithfully it reproduces the original artwork.",
+                       "fidelity":  "The lacquer was cut AAA from the original session tapes at Sterling Sound by mastering engineer Ryan K. Smith, pressed on 180-gram vinyl at a well-regarded specialist plant. Collectors generally rate Craft/Fantasy Jazz AAA reissues of this era as faithful, musical cuts that improve meaningfully on generic reissues, though the mono format here is a deliberate limited-run choice rather than a reconstruction of any specific vintage mono cut. Within this album\u0027s fidelity hierarchy, this pressing ranks below the original 1959 Riverside mono first pressing in collector esteem but above most later Japanese and digital-era reissues, reflecting its direct analog lineage and limited pressing run.",
+                       "generalNotes":  "This is the 2026 Craft Recordings mono reissue of Out of the Blue, not an original Riverside pressing. The label\u0027s own print line, ℗ 2026 \u0026 © 1959 Craft Recordings, dates the pressing no earlier than 2026, and the runouts carry STERLING / RKS, naming a modern lacquer cut at Sterling Sound rather than any period mastering. It was issued as a Record Store Day Black Friday limited mono edition on 180-gram vinyl, pressed at Fidelity Record Pressing, with the design closely copying the original 1959 Riverside blue label. No deep groove or other period pressing marks appear on either side. The jacket keeps its original shrink film.",
+                       "vinylGradeSides":  [
+                                               "NM LIMITED EDITION ORIGINAL SLEEVE",
+                                               "NM LIMITED EDITION ORIGINAL SLEEVE",
+                                               "",
+                                               ""
+                                           ],
+                       "discogsListingUrl":  "",
+                       "ebayItemUrl":  "",
+                       "soldDate":  "",
+                       "variantChronology":  "1959 - US Riverside RLP 12-293, mono\n1959 - US Riverside RLP 1131, stereo\n1963 - Japan Riverside SR-7057, stereo\n1965 - Japan Riverside SR-7057, promotional test pressing\n1982 - Japan Riverside SMJ-6301(M), mono reissue\nc. 1985 - US Original Jazz Classics OJC-5667\n2026 - US Craft Recordings CR 01368, mono, Record Store Day Black Friday limited edition  \u003c- this copy",
+                       "slug":  "blue-mitchell-out-of-the-blue",
+                       "tab":  "Collection",
+                       "fileUnder":  "Blue Mitchell"
+                   },
+                   {
+                       "artist":  "Roger Waters",
+                       "title":  "Amused to Death",
+                       "year":  "2023",
+                       "labelName":  "Analogue Productions",
+                       "labelNumber":  "AAPP 468761-45",
+                       "monoStereo":  "Stereo (Q Sound mix)",
+                       "countryOfOrigin":  "US",
+                       "format":  "4xLP box set",
+                       "genre":  "Rock - Progressive/Art Rock",
+                       "speed":  "45 RPM",
+                       "producer":  "Patrick Leonard, Roger Waters and Nick Griffiths (1992 production); James Guthrie (2015 remix heard on this pressing)",
+                       "composer":  "Roger Waters",
+                       "conductor":  "Michael Kamen",
+                       "performerOrchestra":  "National Philharmonic Orchestra",
+                       "musicians":  "Roger Waters (bass, guitars, synthesizer, vocals), Jeff Beck (guitar), Andy Fairweather-Low (guitar, vocals), Graham Broad (drums, percussion), John Patitucci (bass, electric guitar), Jeff Porcaro (drums), John “Rabbit” Bundrick (organ), Rita Coolidge (vocals), P.P. Arnold (vocals), Katie Kissoon (vocals), Doreen Chanter (vocals), Michael Kamen (arranger, conductor), National Philharmonic Orchestra",
+                       "coverGrade":  "NM",
+                       "vinylGrade":  "NM",
+                       "matrix":  {
+                                      "a":  "APP468761-45-A (02) BERNIE GRUNDMAN 39517.1(3)",
+                                      "b":  "APP468761-45-B (02) BERNIE GRUNDMAN 39517.2(3)",
+                                      "c":  "APP468761-45-C (02) BERNIE GRUNDMAN 39517.3(3)",
+                                      "d":  "APP468761-45-D (02) BERNIE GRUNDMAN 39517.4(3)"
+                                  },
+                       "sides":  [
+                                     "1. The Ballad Of Bill Hubbard\n2. What God Wants, Part I\n3. Perfect Sense, Part I\n4. Perfect Sense, Part II",
+                                     "1. The Bravery Of Being Out Of Range\n2. Late Home Tonight, Part I\n3. Late Home Tonight, Part II\n4. Too Much Rope",
+                                     "1. What God Wants, Part II\n2. What God Wants, Part III\n3. Watching TV",
+                                     "1. Three Wishes\n2. It\u0027s A Miracle\n3. Amused To Death"
+                                 ],
+                       "albumStory":  "Amused to Death was Roger Waters\u0027s third solo album, released in September 1992 after a five-year gap and recorded across several studios and years following the acrimony of his departure from Pink Floyd. Conceived around the Gulf War\u0027s television coverage and the numbing effect of mass media, the record is a concept piece framed by a chimpanzee watching endless channels of human folly, with recurring characters and a narrative arc that circles back on itself in its closing title track. Waters assembled a cast of high-profile session players, most strikingly guitarist Jeff Beck, whose solos anchor several of the album\u0027s key moments, alongside vocalists P.P. Arnold and Rita Coolidge and orchestral arrangements by the late Michael Kamen. The album extended the cinematic, almost radio-play production style Waters had explored on The Wall and The Final Cut into a fully solo, post-Floyd statement on media, memory and war. It was received as his strongest and most focused solo work, widely regarded by critics and longtime fans as a late-career high point that rivalled his work with Pink Floyd, and it has retained a devoted following among progressive rock listeners for its production ambition and lyrical bite. Its themes of media saturation and manufactured spectacle have only grown more resonant with time, cementing its reputation as one of the most fully-realized solo records by any former Pink Floyd member.",
+                       "lpNotes":  "2023 Analogue Productions 4x45 RPM box set reissue, Bernie Grundman cut from the 2015 James Guthrie remix - a later pressing, not the 1992 original or the 2015 33 1/3 RPM two-LP set.",
+                       "labelNotes":  "Each side carries the album\u0027s own eye-photograph artwork rather than a standard Columbia layout, with the Columbia, Legacy, Analogue Productions and Quality Record Pressings logos printed small in a row at the foot and the title lettering across the top. The copyright lines read © 1992, 2021 Columbia Records / ℗ 1992 Columbia Records, manufactured for Analogue Productions by Sony Music Entertainment at 25 Madison Avenue, New York - a 2021 copyright date that places this pressing no earlier than 2021, well after the 2015 two-LP Analogue Productions reissue that preceded it. The design is a dedicated reissue label, not a reproduction of any original Columbia label, and it identifies this copy as the later 45 RPM Analogue Productions box rather than the 1992 original or the 2015 33 1/3 RPM set.",
+                       "fidelity":  "This box presents Bernie Grundman\u0027s 45 RPM lacquer cut of the 2015 James Guthrie stereo remix, pressed to 180g vinyl; the gatefolds credit Quality Record Pressings while a sticker on the shrink-wrap of this release notes RTI as the pressing plant. Collectors on the forums and audiophile reviewers rate the 45 RPM Analogue Productions cut as the best-sounding version of the album available on vinyl, citing the wider dynamic range and quieter surfaces that the higher speed and half-speed-style cutting allow. It ranks above both the 1992 original Columbia pressing and the 2015 Analogue Productions 33 1/3 RPM two-LP reissue, which share an earlier, more compressed mix predating the 2015 remix.",
+                       "generalNotes":  "This copy is the Analogue Productions 180g 45 RPM four-LP box set, matched by its printed catalogue and barcode numbers and its matrix, which reads APP468761-45 for each side with the Bernie Grundman mastering credit and plating codes. The labels carry a copyright line of 1992, 2021, meaning this pressing cannot have been made before 2021; the matched release for this exact box dates to 2023. It is a reissue built from the 2015 James Guthrie stereo remix, cut at 45 RPM rather than the original 1992 mix or the earlier 2015 33 1/3 RPM Analogue Productions two-LP set.",
+                       "vinylGradeSides":  [
+                                               "NM ORIGINAL SLEEVE",
+                                               "",
+                                               "NM ORIGINAL SLEEVE",
+                                               "NM ORIGINAL SLEEVE"
+                                           ],
+                       "boxRunouts":  {
+                                          "5":  "APP468761-45-E (02) BERNIE GRUNDMAN 39517.5(3)",
+                                          "6":  "APP468761-45-F (02) BERNIE GRUNDMAN 39517.6(3)",
+                                          "7":  "APP468761-45-G (02) BERNIE GRUNDMAN 39517.7(3)",
+                                          "8":  "APP468761-45-H (02) BERNIE GRUNDMAN 39517.8(3)"
+                                      },
+                       "boxGrades":  {
+                                         "5":  "NM ORIGINAL SLEEVE",
+                                         "6":  "NM ORIGINAL SLEEVE",
+                                         "7":  "NM ORIGINAL SLEEVE",
+                                         "8":  "NM ORIGINAL SLEEVE"
+                                     },
+                       "boxTracks":  {
+                                         "5":  "1. Watching TV",
+                                         "6":  "1. Three Wishes",
+                                         "7":  "1. It\u0027s A Miracle",
+                                         "8":  "1. Amused To Death"
+                                     },
+                       "discogsListingUrl":  "",
+                       "ebayItemUrl":  "",
+                       "soldDate":  "",
+                       "variantChronology":  "1992 - US Columbia CK 47127\n1992 - Europe Columbia 468761 1\n2015 - US Analogue Productions AAPP 468761, 2xLP 200g 33 1/3 RPM series\n2023 - US Analogue Productions AAPP 468761-45, 4xLP 180g 45 RPM box set series  \u003c- this copy",
+                       "slug":  "rodger-waters-amused-to-death",
+                       "tab":  "Collection",
+                       "fileUnder":  "Roger Waters"
                    },
                    {
                        "artist":  "Aretha Franklin",
