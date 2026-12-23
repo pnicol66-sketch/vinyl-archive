@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-23T23:15:15.872Z",
+    "generated":  "2026-12-23T23:29:08.153Z",
     "site":  {
                  "title":  "Vinyl Curator",
                  "baseUrl":  "https://vinylcurator.net",
@@ -810,7 +810,7 @@
                        "discogsListingUrl":  "",
                        "ebayItemUrl":  "",
                        "soldDate":  "",
-                       "variantChronology":  "1972 - US Atlantic SD 7213, stereo\n1972 - US Atlantic SD 7213, mono promotional pressing\n2000s - US Atlantic/Rhino SD 7213, Scorpio Music-licensed reissue  \u003c- this copy\n2000s - US Atlantic/Rhino licensed reissue (Scorpio Music distribution), Rainbo pressing\n2021 - US Atlantic/Rhino RCV1 7213, opaque mustard yellow vinyl reissue\n2022 - US Atlantic 75 Series/Analogue Productions APLPATL061-45, 180g 45rpm 2LP",
+                       "variantChronology":  "1972 - US Atlantic SD 7213, stereo\n1972 - US Atlantic SD 7213, mono promotional pressing\n2000s - US Atlantic/Rhino SD 7213, Scorpio Music-licensed reissue  \u003c- this copy\n2021 - US Atlantic/Rhino RCV1 7213, opaque mustard yellow vinyl reissue\n2022 - US Atlantic 75 Series/Analogue Productions APLPATL061-45, 180g 45rpm 2LP",
                        "slug":  "aretha-franklin-young-gifted-and-black",
                        "tab":  "Collection",
                        "fileUnder":  "Aretha Franklin"
@@ -3903,7 +3903,7 @@
                    {
                        "artist":  "Bob Seger \u0026 The Silver Bullet Band",
                        "title":  "Live Bullet",
-                       "year":  "1981",
+                       "year":  "1981 or later",
                        "labelName":  "Capitol Records",
                        "labelNumber":  "SKBB-511523",
                        "monoStereo":  "Stereo",
