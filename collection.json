@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-22T02:36:39.025Z",
+    "generated":  "2026-12-23T14:42:51.032Z",
     "site":  {
                  "title":  "Vinyl Curator",
                  "baseUrl":  "https://vinylcurator.net",
@@ -393,8 +393,8 @@
                        "coverGrade":  "NM",
                        "vinylGrade":  "NM",
                        "matrix":  {
-                                      "a":  "BOO334167-01-A KPG\u0026JH@CA 38080.1 (3)",
-                                      "b":  "BOO334167-01-B KPG\u0026JH@CA 38080.2 (3)",
+                                      "a":  "B0034167-01-A KPG\u0026JH@CA 38080.1 (3)",
+                                      "b":  "B0034167-01-B KPG\u0026JH@CA 38080.2 (3)",
                                       "c":  "",
                                       "d":  ""
                                   },
@@ -1034,10 +1034,10 @@
                        "coverGrade":  "NM",
                        "vinylGrade":  "NM",
                        "matrix":  {
-                                      "a":  "AJAZ-9376A KPG\u0026SHEATH 8518.1(3)",
-                                      "b":  "AJAZ-9376B KPG\u0026SHEATH 8518.2(3)",
-                                      "c":  "AJAZ-9376C KPG\u0026SHEATH 8518.3(3)",
-                                      "d":  "AJAZ-9376D KPG\u0026SHEATH 8518.4(3)"
+                                      "a":  "AJAZ-9376A KPG\u0026SH@ATM 8518.1(3)",
+                                      "b":  "AJAZ-9376B KPG\u0026SH@ATM 8518.2(3)",
+                                      "c":  "AJAZ-9376C KPG\u0026SH@ATM 8518.3(3)",
+                                      "d":  "AJAZ-9376D KPG\u0026SH@ATM 8518.4(3)"
                                   },
                        "sides":  [
                                      "1. Gloria\u0027s Step\n2. My Man\u0027s Gone Now",
@@ -1279,8 +1279,8 @@
                        "coverGrade":  "NM",
                        "vinylGrade":  "NM",
                        "matrix":  {
-                                      "a":  "BOO33673-01-A KPG\u0026JH@CA 37489.1 (3)",
-                                      "b":  "BOO33673-01-B KPG\u0026JH@CA 37489.2 (3)",
+                                      "a":  "B0033673-01-A KPG\u0026JH@CA 37489.1 (3)",
+                                      "b":  "B0033673-01-B KPG\u0026JH@CA 37489.2 (3)",
                                       "c":  "",
                                       "d":  ""
                                   },
@@ -4213,8 +4213,8 @@
                        "coverGrade":  "NM",
                        "vinylGrade":  "NM",
                        "matrix":  {
-                                      "a":  "BOD37322.01.A 41114 1 (3) KPG@CA",
-                                      "b":  "BOD37322.01.B 41114 2 (3) KPG@CA",
+                                      "a":  "B0037322-01-A 41114.1 (3) KPG@CA",
+                                      "b":  "B0037322-01-B 41114.2 (3) KPG@CA",
                                       "c":  "",
                                       "d":  ""
                                   },
@@ -4262,8 +4262,8 @@
                        "coverGrade":  "NM",
                        "vinylGrade":  "NM",
                        "matrix":  {
-                                      "a":  "5832028 BNO3096 01 A1 00602458320282-A KOG@CA",
-                                      "b":  "5832028 BNO3096 01 B1 00602458320282-B KOG@CA",
+                                      "a":  "5832028 BN03096-01 A1 00602458320282-A KPG@CA",
+                                      "b":  "5832028 BN03096-01 B1 00602458320282-B KPG@CA",
                                       "c":  "",
                                       "d":  ""
                                   },
@@ -5439,7 +5439,7 @@
                        "vinylGrade":  "NM",
                        "matrix":  {
                                       "a":  "105888A1FK 60251797341(1)",
-                                      "b":  "105888B2FK",
+                                      "b":  "108588B2FK",
                                       "c":  "105889C1FK 60251797342(8)",
                                       "d":  "105889D1FK 60251797342(8)"
                                   },
@@ -5634,8 +5634,8 @@
                        "coverGrade":  "NM",
                        "vinylGrade":  "NM",
                        "matrix":  {
-                                      "a":  "BOO37321-01-A KPG@CA 41091.1 (3)",
-                                      "b":  "BOO37321-01-B KPG@CA 41091.2 (3)",
+                                      "a":  "B0037321-01-A KPG@CA 41091.1 (3)",
+                                      "b":  "B0037321-01-B KPG@CA 41091.2 (3)",
                                       "c":  "",
                                       "d":  ""
                                   },
@@ -5683,8 +5683,8 @@
                        "coverGrade":  "NM",
                        "vinylGrade":  "NM",
                        "matrix":  {
-                                      "a":  "KPG\u0026RSCATM ZZZZ CLP-7058-A 15626.1 (3)",
-                                      "b":  "KPG\u0026RSCATM ZZZZ CLP-7058-B 15626.2 (3)",
+                                      "a":  "KPG\u0026RS@ATM ZZZZ CLP-7058-A 15626.1 (3)",
+                                      "b":  "KPG\u0026RS@ATM ZZZZ CLP-7058-B 15626.2 (3)",
                                       "c":  "",
                                       "d":  ""
                                   },
@@ -6124,8 +6124,8 @@
                        "coverGrade":  "VG+",
                        "vinylGrade":  "NM-",
                        "matrix":  {
-                                      "a":  "SE-4447-ST-SIDE 1 M\u0026S-760 11",
-                                      "b":  "SE-4447-ST-SIDE 2 M\u0026S-761 11",
+                                      "a":  "SE-4447-ST-SIDE 1 MGS-760 11",
+                                      "b":  "SE-4447-ST-SIDE 2 MGS-761 11",
                                       "c":  "",
                                       "d":  ""
                                   },
@@ -6271,8 +6271,8 @@
                        "coverGrade":  "NM",
                        "vinylGrade":  "NM",
                        "matrix":  {
-                                      "a":  "BOO31882-01-A KPG@CA 35281.1 (3)",
-                                      "b":  "BOO31882-01-B KPG@CA 35281.2 (3)",
+                                      "a":  "B0031882-01-A KPG@CA 35281.1 (3)",
+                                      "b":  "B0031882-01-B KPG@CA 35281.2 (3)",
                                       "c":  "",
                                       "d":  ""
                                   },
@@ -6859,8 +6859,8 @@
                        "coverGrade":  "NM",
                        "vinylGrade":  "NM",
                        "matrix":  {
-                                      "a":  "BNO141401A1 5524256 00602455242563-A KPG@CA",
-                                      "b":  "BNO141401B1 5524256 00602455242563-B KPG@CA",
+                                      "a":  "BN01414-01 A1 5524256 00602455242563-A KPG@CA",
+                                      "b":  "BN01414-01 B1 5524256 00602455242563-B KPG@CA",
                                       "c":  "",
                                       "d":  ""
                                   },
@@ -8035,7 +8035,7 @@
                        "coverGrade":  "NM-",
                        "vinylGrade":  "EX+",
                        "matrix":  {
-                                      "a":  "MCA-5693-M-ASR-11 Q5 4",
+                                      "a":  "MCA-5693-M-ASR-11 [Artisan logo] 5 ⧈-G-⧈ 4",
                                       "b":  "MCA-5694-M-ASR-4 Q5 4",
                                       "c":  "",
                                       "d":  ""
@@ -8803,7 +8803,7 @@
                    {
                        "artist":  "Kenny Burrell With John Coltrane",
                        "title":  "The Kenny Burrell Quintet With John Coltrane",
-                       "year":  "c. 1971-1976",
+                       "year":  "1979 or later",
                        "labelName":  "Prestige",
                        "labelNumber":  "PR 7532 (P-7532)",
                        "monoStereo":  "Stereo (electronically reprocessed from the 1958 mono session, per the front-cover disclaimer)",
@@ -8819,7 +8819,7 @@
                        "coverGrade":  "VG+",
                        "vinylGrade":  "NM",
                        "matrix":  {
-                                      "a":  "P7532A (ORIG MONO)-2 P T1 A FS12529 AMPLRPT##1",
+                                      "a":  "P7532A (ORIG MONO)-2 P T1 A FS12.5.79 DT AMPCRPTH#1",
                                       "b":  "P7532B P GP A",
                                       "c":  "",
                                       "d":  ""
@@ -8831,7 +8831,7 @@
                                      ""
                                  ],
                        "albumStory":  "This session was cut on March 7, 1958 at Rudy Van Gelder\u0027s Hackensack studio, one of several one-off Prestige pairings producer Bob Weinstock engineered between contracted sidemen rather than a working band, bringing together John Coltrane - between his Miles Davis and Thelonious Monk tenures and just beginning to codify the harmonic vocabulary that would define his solo career - with guitarist Kenny Burrell, a fellow Detroit-schooled player whose lyrical, blues-rooted approach offered a different foil than the pianists Coltrane usually worked opposite. Tommy Flanagan, Paul Chambers and Jimmy Cobb, all Detroit or Davis-band alumni, filled out a quintet that moves easily between the burning original “Freight Trane” and the ballad reading of “Why Was I Born?,” standing as the only studio quintet date Burrell and Coltrane ever led together.",
-                       "lpNotes":  "Fantasy-era reissue (c.1971-76) - yellow Prestige label, blue flying-bird logo, \u0027Prestige Records, Berkeley, California\u0027 rim text; not the original mono New Jazz or the first Prestige stereo pressing.",
+                       "lpNotes":  "Fantasy-era reissue (1979 or later) - yellow Prestige label, blue flying-bird logo, \u0027Prestige Records, Berkeley, California\u0027 rim text; not the original mono New Jazz or the first Prestige stereo pressing.",
                        "labelNotes":  "The side labels are yellow with a two-tone blue \"flying bird\" Prestige logo above black \"Prestige\" script, and the perimeter text reads \"PRESTIGE RECORDS, BERKELEY, CALIFORNIA\" - the post-1971 Fantasy-era Prestige label, adopted once Fantasy Records (Berkeley, CA) bought the Prestige catalogue from Bob Weinstock. That address/logo combination places this pressing well after the 1962 New Jazz NJLP 8276 original and the 1967-68 first Prestige PRST 7532 stereo issue (which carried the earlier NYC-address Prestige fan-logo label), making this copy a Fantasy-era repress of the single-LP program, not the original or the first stereo issue, and distinct again from the later 1976 P-24059 two-LP compilation that combined this session with \u0027The Cats.\u0027",
                        "fidelity":  "This is an \u0027electronically remastered for stereo\u0027 rechanneled cut of a 1958 mono Van Gelder session, mastered/pressed during the Fantasy era, generally regarded by collectors on the forums as inferior to Van Gelder\u0027s own mono cuts and even to the first genuine Prestige stereo issue; pressing quality from this era is also often described as thin/noisy compared to the 1950s-60s Prestige/Van Gelder pressings. In the fidelity hierarchy for this session it ranks below the 1962 New Jazz NJLP 8276 mono original (true Van Gelder mono cut), below a genuine first stereo Prestige pressing if one exists, and below the Original Jazz Classics/Craft Recordings audiophile reissues mastered from the analog tapes by Kevin Gray/Fantasy engineers.",
                        "generalNotes":  "This copy is a Fantasy/Berkeley-era Prestige reissue of the single-LP program (Freight Trane/I Never Knew/Lyresto//Why Was I Born/Big Paul), issued under catalogue number P-7532, not the two-LP P-24059 compilation, which has four sides and different matrix prefixes P24059A-D. The yellow label with the blue flying-bird logo and \u0027Prestige Records, Berkeley, California\u0027 rim text dates it to after Fantasy\u0027s 1971 purchase of the Prestige catalogue, placing it well below the 1962 New Jazz NJLP 8276 mono original and the 1967-68 first Prestige stereo pressing in the hierarchy. The runouts read P7532A/-2 and P7532B, matching the matrix format for this catalogue number\u0027s Berkeley-rim-text version.",
@@ -8844,7 +8844,7 @@
                        "discogsListingUrl":  "",
                        "ebayItemUrl":  "",
                        "soldDate":  "",
-                       "variantChronology":  "1962 - US New Jazz NJLP 8276, mono original\n1967-68 - US Prestige PRST 7532, first stereo Van Gelder pressing\n1972 - US Prestige P-7532/PR-7532, Fantasy/Berkeley-era Terre Haute reissue, yellow \u0027flying bird\u0027 label  \u003c- this copy\n1973 - Japan Prestige LPR-8856 reissue",
+                       "variantChronology":  "1962 - US New Jazz NJLP 8276, mono original\n1967-68 - US Prestige PRST 7532, first stereo Van Gelder pressing\n1973 - Japan Prestige LPR-8856 reissue\n1979 - US Prestige P-7532/PR-7532, Fantasy/Berkeley-era Terre Haute reissue, yellow \u0027flying bird\u0027 label  \u003c- this copy",
                        "slug":  "kenny-burrell-kenny-burrell-with-john-coltrane",
                        "tab":  "Collection",
                        "fileUnder":  "Kenny Burrell"
@@ -11759,8 +11759,8 @@
                        "coverGrade":  "NM-",
                        "vinylGrade":  "NM",
                        "matrix":  {
-                                      "a":  "ES12014A BELL SOUND SE",
-                                      "b":  "ES12014B BELL SOUND SE",
+                                      "a":  "ES12014A BELL SOUND SK",
+                                      "b":  "ES12014B BELL SOUND SK",
                                       "c":  "",
                                       "d":  ""
                                   },
@@ -15091,10 +15091,10 @@
                        "coverGrade":  "NM",
                        "vinylGrade":  "NM",
                        "matrix":  {
-                                      "a":  "2ACMJ-40012-NO TR CR7176-1 1-1 PRC",
-                                      "b":  "2ACMJ-40013-NO-1 1-1 TR CR7176 PRC",
-                                      "c":  "2ACMJ-40014-NO-1 1-1 TR CR7176 PRC",
-                                      "d":  "2ACMJ-40015-NO-1-1-1 TR CR7176 PRC"
+                                      "a":  "2ACMJ-40012-NO (TR) CR7/76-1 1-1 PRC",
+                                      "b":  "2ACMJ-40013-NO-1 1-1 (TR) CR7/76 PRC",
+                                      "c":  "2ACMJ-40014-NO-1 1-1 (TR) CR7/76 PRC",
+                                      "d":  "2ACMJ-40015-NO-1-1-1 (TR) CR7/76 PRC"
                                   },
                        "sides":  [
                                      "1. Hobo Flats 4:12\n2. Post No Bills 5:28\n3. A Bientot 3:44\n4. Three Plus One 3:24",
@@ -15173,7 +15173,7 @@
                    {
                        "artist":  "Otis Spann",
                        "title":  "The Blues Never Die!",
-                       "year":  "c. 1971-85",
+                       "year":  "1979 or later",
                        "labelName":  "Prestige",
                        "labelNumber":  "PRT-7719 (labels); PR 7719 (cover)",
                        "monoStereo":  "Stereo",
@@ -15189,8 +15189,8 @@
                        "coverGrade":  "EX",
                        "vinylGrade":  "NM",
                        "matrix":  {
-                                      "a":  "P7719A-1 T1 FS7979TD TMPCRPTH#1 1 C",
-                                      "b":  "P7719B-1 T1 FS7979TD TMPCRPTH#1 3 A",
+                                      "a":  "P7719A-1 T1 FS7979 DT TMPCRPTH#1 1 C",
+                                      "b":  "P7719B-1 T1 FS7979 DT TMPCRPTH#1 3 A",
                                       "c":  "",
                                       "d":  ""
                                   },
@@ -15201,7 +15201,7 @@
                                      ""
                                  ],
                        "albumStory":  "Recorded in Chicago in 1965, this session paired pianist Otis Spann - the longtime anchor of Muddy Waters\u0027s band - with harmonica player and singer James Cotton, another key member of that same group, backed by additional Waters sidemen drawn from the club date circuit around Pepper\u0027s Lounge on the city\u0027s South Side. By the mid-1960s Spann had spent more than a decade as one of the most in-demand session and bandstand pianists in Chicago blues, prized for a touch that was both percussive and deeply lyrical, and this date let him step forward as leader and vocalist on his own compositions alongside a handful of covers, including Elmore James\u0027s slide-guitar staple and a Muddy Waters standard. The program mixes originals credited to Spann and Cotton with blues repertoire staples, giving both men ample room to stretch out as singers in a relaxed, in-the-pocket small-group setting that mirrored the sound of a typical late-night set at the club where they worked. The album captures a particularly fertile stretch for Chicago\u0027s postwar blues community, when the music associated with the Waters band was reaching wider audiences through folk and blues festival bookings even as the core players kept their working rapport sharp in nightly performance. Critics at the time praised the record\u0027s unforced, idiomatic feel and singled out Spann\u0027s playing as some of his most satisfying on record, cementing his reputation as a stylistic descendant of the pre-war barrelhouse and boogie-woogie pianists transplanted into the electric Chicago idiom. It remains valued today as one of the most purely enjoyable latter-day documents of the Muddy Waters band\u0027s rhythm section working on its own terms, and a high point in Spann\u0027s discography as a leader.",
-                       "lpNotes":  "Fantasy-era reissue (c. 1971-85) - Berkeley/Fantasy-distributed yellow label with the flying-bird device, replacing the original 1960s trident pressing.",
+                       "lpNotes":  "Fantasy-era reissue (1979 or later) - Berkeley/Fantasy-distributed yellow label with the flying-bird device, replacing the original 1960s trident pressing.",
                        "labelNotes":  "Both sides carry a yellow ground with black print, the album title and artist name centred under a stylised flying bird device - a white bird on Side 1 with a faint ghosted Prestige wordmark above the title, and a grey bird with the word Prestige printed in yellow on Side 2 - with the rim reading Distributed by Fantasy Records, Berkeley, California. This bird-device design replaced Prestige\u0027s 1960s trident label after Fantasy Records bought the company in 1971 and moved operations to Berkeley, placing this pressing within the Fantasy-distribution era that ran from 1971 into the 1980s. The labels print the catalogue number as PRT-7719, while the jacket still carries the earlier PR 7719 form, a mismatch typical of catalogue numbers carried over unchanged across a reissue\u0027s artwork and its label plate. This design sits below the original mid-1960s trident-label pressings of PR 7391/PR 7719 in the release chronology and represents a later Fantasy-era repressing rather than an original pressing.",
                        "fidelity":  "This pressing dates from Prestige\u0027s Fantasy-distribution years, when reissues were run on lighter-weight stock than the original Bergenfield-era pressings and mastered from second-generation stereo tapes rather than the original session masters used for the first trident-label issues. Collectors generally rate the original mid-1960s Prestige stereo pressing as the sonic benchmark for this title, with the Fantasy-era yellow-label reissues regarded as serviceable but somewhat flatter and less dynamic. No audiophile remastering of this title (Analogue Productions, Mobile Fidelity, or similar) exists, so the choice for critical listening remains between the scarce original trident pressing and later reissues such as this one.",
                        "generalNotes":  "This copy carries the yellow Prestige label with the Fantasy flying-bird device and the Distributed by Fantasy Records, Berkeley, California rim text, placing it in the Fantasy-ownership era that began in 1971 when Fantasy Records bought Prestige and relocated it to Berkeley - well after the original mid-1960s trident-label pressings of this title. The labels print the catalogue number as PRT-7719 while the jacket retains the earlier PR 7719 form, and the back cover still carries the note that the album was formerly catalogued as Prestige 7391, a holdover from the original artwork carried into this later repressing. The runout etchings carry reissue-stamper codes rather than the trident-era original stampers, placing this pressing in the Fantasy era rather than as a first issue.",
@@ -15214,7 +15214,7 @@
                        "discogsListingUrl":  "",
                        "ebayItemUrl":  "",
                        "soldDate":  "",
-                       "variantChronology":  "1965 - US Prestige PR 7391, mono, first issue\n1965 - US Prestige PR 7719, stereo channel\n1965 - UK Stateside SL 10169, mono\n1969 - US Prestige PR 7719/PRST 7719, stereo reissue\n1971-1985 - US Prestige PRT-7719, Fantasy series, stereo reissue  \u003c- this copy\n1982 - Italy Prestige HBS 8012, stereo reissue\nn.d. - Germany Bellaphon BJS 4053, stereo reissue\nn.d. - UK Ace CH 231, stereo reissue\n1990 - US Original Blues Classics OBC-530, remastered reissue",
+                       "variantChronology":  "1965 - US Prestige PR 7391, mono, first issue\n1965 - US Prestige PR 7719, stereo channel\n1965 - UK Stateside SL 10169, mono\n1969 - US Prestige PR 7719/PRST 7719, stereo reissue\n1979 - US Prestige PRT-7719, Fantasy series, stereo reissue  \u003c- this copy\n1982 - Italy Prestige HBS 8012, stereo reissue\nn.d. - Germany Bellaphon BJS 4053, stereo reissue\nn.d. - UK Ace CH 231, stereo reissue\n1990 - US Original Blues Classics OBC-530, remastered reissue",
                        "slug":  "otis-spann-the-blues-never-die",
                        "tab":  "Collection",
                        "fileUnder":  "Otis Spann"
@@ -15385,10 +15385,10 @@
                        "coverGrade":  "NM",
                        "vinylGrade":  "NM",
                        "matrix":  {
-                                      "a":  "24-96 MASTERING FN SOAKLP263 A BL52272-01 A1",
-                                      "b":  "24-96 MASTERING FN SOAKLP263 B BL52272-01 B1",
-                                      "c":  "24-96 MASTERING FN SOAKLP263 C BL52272-01 C1",
-                                      "d":  "24-96 MASTERING FN SOAKLP263 D BL52272-01 D1"
+                                      "a":  "24-96 MASTERING FN SOAKLP263 A BL52872-01 A1",
+                                      "b":  "24-96 MASTERING FN SOAKLP263 B BL52872-01 B1",
+                                      "c":  "24-96 MASTERING FN SOAKLP263 C BL52872-02 C1",
+                                      "d":  "24-96 MASTERING FN SOAKLP263 D BL52872-02 D1"
                                   },
                        "sides":  [
                                      "1. Forever Chemicals\n2. Beautiful James\n3. Hugz",
@@ -15599,8 +15599,8 @@
                        "coverGrade":  "NM",
                        "vinylGrade":  "NM",
                        "matrix":  {
-                                      "a":  "BOO29413-01-A KPG@CA 32059.1(3)",
-                                      "b":  "BOO29413-01-B KPG@CA 32059.2(3)",
+                                      "a":  "B0029413-01-A KPG@CA 32059.1(3)",
+                                      "b":  "B0029413-01-B KPG@CA 32059.2(3)",
                                       "c":  "",
                                       "d":  ""
                                   },
@@ -16187,8 +16187,8 @@
                        "coverGrade":  "NM",
                        "vinylGrade":  "NM",
                        "matrix":  {
-                                      "a":  "B0030487-01-A KPH\u0026JH@CA 3347.1 (3)",
-                                      "b":  "B0030487-01-B KPH\u0026JH@CA 3347.2 (3)",
+                                      "a":  "B0030487-01-A KPG\u0026JH@CA 33347.1 (3)",
+                                      "b":  "B0030487-01-B KPG\u0026JH@CA 33347.2 (3)",
                                       "c":  "",
                                       "d":  ""
                                   },
@@ -17461,7 +17461,7 @@
                        "coverGrade":  "NM-",
                        "vinylGrade":  "NM",
                        "matrix":  {
-                                      "a":  "XSM 135311-1 IF 0 P B2",
+                                      "a":  "XSM 135311-1F 0 P B2",
                                       "b":  "XSM 135312-1F 0 P",
                                       "c":  "",
                                       "d":  ""
