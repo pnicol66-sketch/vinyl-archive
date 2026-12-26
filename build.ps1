@@ -251,16 +251,81 @@ if ($null -ne $tenantCfg.watermark) { $Watermark = [string]$tenantCfg.watermark 
 # build.config.json defines "tenants": { "<slug>": { "photoRoots": [...] } } for
 # this (non-owner) tenant, REPLACE the global roots with the client's; likewise
 # folderOverrides. The owner always uses the global roots (unchanged).
+#
+# A PRIVATE SITE WITH AN EXPORT OF ITS OWN TAKES PHOTOS FROM ITS OWN FOLDERS OR NOT AT ALL (OI-118: the watcher now
+# publishes it with nobody looking). $OwnPhotosOnly: with no folder registered the build stops, where it had fallen back
+# to the owner's; and the photo folder guard refuses an album whose folder is outside them, whatever path the export
+# gives. A site showing the owner's own export (a demo) uses the owner's folders, as before.
+#
+# And a folder somebody shares reaches this PC as a Drive SHORTCUT, which Drive for Desktop shows as a .lnk file, never
+# a folder - so an album could not be opened through it. Expand-PhotoRoots follows each shortcut directly inside a
+# registered folder (or standing in its place) to the folder it names.
+$OwnPhotosOnly = ($private -and [string]$tenantCfg.dataFile -ne 'collection.json')
+function Get-ShortcutFolder([string]$lnk) {
+  try {
+    $dir = (New-Object -ComObject Shell.Application).NameSpace([IO.Path]::GetDirectoryName($lnk))
+    $target = [string]$dir.ParseName([IO.Path]::GetFileName($lnk)).GetLink.Path
+    if ($target -and (Test-Path -LiteralPath $target -PathType Container)) { return $target }
+  } catch { }
+  return ''
+}
+function Expand-PhotoRoots($roots) {
+  $out = New-Object System.Collections.Generic.List[string]
+  foreach ($r in @($roots)) {
+    $here = [string]$r
+    if (-not (Test-Path -LiteralPath $here -PathType Container)) {
+      $via = if (Test-Path -LiteralPath "$here.lnk" -PathType Leaf) { Get-ShortcutFolder "$here.lnk" } else { '' }
+      if (-not $via) { $out.Add($here); continue }   # kept, so the guard names the folder it looked for
+      $here = $via
+    }
+    $out.Add($here)
+    foreach ($l in @(Get-ChildItem -LiteralPath $here -Filter '*.lnk' -File | Sort-Object Name)) {
+      $t = Get-ShortcutFolder $l.FullName
+      if ($t -and -not $out.Contains($t)) { $out.Add($t) }
+    }
+  }
+  return $out.ToArray()
+}
+function Test-InPhotoRoots([string]$folder) {
+  $f = [IO.Path]::GetFullPath($folder).TrimEnd('\') + '\'
+  foreach ($r in $PhotoRoots) {
+    if ($f.StartsWith([IO.Path]::GetFullPath($r).TrimEnd('\') + '\', [StringComparison]::OrdinalIgnoreCase)) { return $true }
+  }
+  return $false
+}
+$ownRoots = $false
 if ($tenantCfg.slug -ne 'owner' -and $cfg -and $cfg.tenants) {
   $tcfg = $cfg.tenants.PSObject.Properties[[string]$tenantCfg.slug]
   if ($tcfg) {
     $tcfg = $tcfg.Value
-    if ($tcfg.photoRoots) { $PhotoRoots = @($tcfg.photoRoots) }
+    if ($tcfg.photoRoots) { $PhotoRoots = @(Expand-PhotoRoots $tcfg.photoRoots); $ownRoots = $true }
     if ($tcfg.folderOverrides) {
       $FolderOverrides = @{}
       foreach ($o in $tcfg.folderOverrides.PSObject.Properties) { $FolderOverrides[$o.Name] = [string]$o.Value }
     }
   }
+}
+if ($OwnPhotosOnly -and -not $ownRoots) {
+  throw ("No photo folder is registered for '$($tenantCfg.slug)' (build.config.json, tenants.$($tenantCfg.slug).photoRoots), " +
+    "so its albums would be looked for in the owner's folders. Nothing was built.")
+}
+# One build of a private site at a time: two at once would write one staging folder. The second waits for the first
+# (the onboarding command and the watcher can start together), then builds, mostly from what the first made. A named
+# lock Windows lets go of when the process ends; released here as well, for a build run inside an open console.
+$BuildLock = $null
+function Exit-BuildLock { if ($script:BuildLock) { try { $script:BuildLock.ReleaseMutex() } catch { }; $script:BuildLock.Dispose(); $script:BuildLock = $null } }
+trap { if ($script:BuildLock) { try { $script:BuildLock.ReleaseMutex() } catch { } }; break }   # a trap covers the whole script, lines above it too: no function here
+if ($private -and -not $CheckOnly -and -not $PlanFolder) {
+  $sha = [Security.Cryptography.SHA1]::Create()
+  try { $h = [BitConverter]::ToString($sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($OutRoot.ToLowerInvariant()))).Replace('-', '') } finally { $sha.Dispose() }
+  $BuildLock = New-Object Threading.Mutex($false, "Local\VinylPrivateBuild-$h")
+  $mine = $false
+  try { $mine = $BuildLock.WaitOne(0) } catch [Threading.AbandonedMutexException] { $mine = $true }
+  if (-not $mine) {
+    Write-Host 'Another build of this site is running - waiting for it to finish ...' -ForegroundColor Cyan
+    try { $mine = $BuildLock.WaitOne([TimeSpan]::FromMinutes(20)) } catch [Threading.AbandonedMutexException] { $mine = $true }
+  }
+  if (-not $mine) { $BuildLock.Dispose(); $BuildLock = $null; throw 'Another build of this site has been running for over 20 minutes. Nothing was built.' }
 }
 
 # Depth of this tenant's pages below the site root, for the '../' asset/nav
@@ -647,8 +712,10 @@ function Build-Nav([string]$current, [string]$root, [string]$albumTab) {
 # build (no names, no LP files, no album.json) is re-scanned once.
 # Version 3 (2026-11-29, OI-275): the entry leaves a same-byte copy of a photo out and names two DIFFERENT files of one
 # photo (dups), so every folder is scanned once afresh.
+# A private site keeps its own, beside its staged pages (never uploaded): written to the owner's, a private build would
+# leave it holding only that site's folders, and the owner's next publish would scan every folder afresh (OI-118).
 $ScanCacheVersion = 3
-$ScanCacheFile = Join-Path $Site '.foldercache.json'
+$ScanCacheFile = Join-Path $(if ($private) { $OutRoot } else { $Site }) '.foldercache.json'
 $ScanCache = @{}
 if ((Test-Path $ScanCacheFile) -and -not $Force -and -not $PlanFolder) {
   try {
@@ -1059,6 +1126,13 @@ if ($PlanFolder) {
 # ---------- load + guard ----------
 if (-not (Test-Path $DataFile)) { throw "Data file not found: $DataFile (run the sheet's Website export first)" }
 $json = [IO.File]::ReadAllText($DataFile, [Text.Encoding]::UTF8) | ConvertFrom-Json
+# The export says which collection wrote it (site.tenant: '' for the owner's), and its file is named for the same one.
+# One that says another is never published here: another site's albums under this site's name (OI-118).
+$wantId = if ([string]$tenantCfg.dataFile -match '^collection-(.+)\.json$') { $Matches[1] } else { '' }
+if ($json.site -and $json.site.PSObject.Properties['tenant'] -and ([string]$json.site.tenant).Trim() -ne $wantId) {
+  throw ("The export in $DataFile was written by the sheet with collection ID '" + ([string]$json.site.tenant).Trim() +
+    "', and this build is for '$wantId'. Set the sheet's collection ID and export again. Nothing was built.")
+}
 
 $priceRx = [regex]'\$\s?\d'
 # Historical narrative amounts ("a $26 million flop") are not listing/value
@@ -1369,6 +1443,10 @@ function Test-PhotoFolders($albums) {
       } else {
         $miss.Add("${label}: its photo folder '$([string]$a.folderName)' is not in " + ($PhotoRoots -join ' or '))
       }
+      continue
+    }
+    if ($OwnPhotosOnly -and $script:FolderHow -ne 'override' -and -not (Test-InPhotoRoots $rf)) {
+      $miss.Add("${label}: its photo folder is outside this collection's own photo folders: $rf")
       continue
     }
     $how[$script:FolderHow] = 1 + [int]$how[$script:FolderHow]
@@ -2596,6 +2674,7 @@ if ($Push) {
         "access to the '$ClientBucket' bucket.")
     }
     Write-Host "Published private client '$($tenantCfg.slug)'. Ensure a Cloudflare Access policy allows their email on $($tenantCfg.slug).vinylcurator.net." -ForegroundColor Green
+    Exit-BuildLock
     return
   }
 
@@ -2613,3 +2692,4 @@ if ($Push) {
     git push
   } finally { Pop-Location }
 }
+Exit-BuildLock

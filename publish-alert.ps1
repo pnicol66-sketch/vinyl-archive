@@ -99,16 +99,18 @@ function Get-ProseGuidance($lines, $albums) {
   $out -join "`r`n"
 }
 
-# The email for an export the watcher is holding: @{ Subject; Body }.
-function New-HoldAlert([string]$gen, [string]$published, [string]$failure, [string]$guide, [string]$sheetUrl, [string]$logFile) {
+# The email for an export the watcher is holding: @{ Subject; Body }. $siteName is the site it is about - the owner's,
+# or a private site by its name and address, whose own sheet is the one to open (OI-118).
+function New-HoldAlert([string]$gen, [string]$published, [string]$failure, [string]$guide, [string]$sheetUrl, [string]$logFile, [string]$siteName = 'vinylcurator.net') {
   $nl = "`r`n"
+  $own = ($siteName -eq 'vinylcurator.net')
   $live = if ($published) { $published } else { '(unknown)' }
-  $open = if ($sheetUrl) { "Open the sheet: $sheetUrl" } else { 'Open the production sheet.' }
-  $b = @('The vinylcurator.net publish FAILED 3 times on the same export and is holding.', '',
+  $open = if ($sheetUrl) { "Open the sheet: $sheetUrl" } elseif ($own) { 'Open the production sheet.' } else { "Open the sheet for $siteName." }
+  $b = @("The $siteName publish FAILED 3 times on the same export and is holding.", '',
     "Export:        $gen", "Live site is:  the export of $live", '')
   if ($guide) {
     $count = @([regex]::Matches($guide, '(?m)^\d+\. ')).Count
-    $subject = "vinylcurator.net publish FAILED - $count field(s) to fix"
+    $subject = "$siteName publish FAILED - $count field(s) to fix"
     $b += 'WHAT TO FIX', 'The site build refuses text that names where a fact came from, mentions the photographs or',
       'the checking, or speaks to the collector. Each field below says what the record IS once fixed;',
       'keep every fact, change only the flagged words.', '', $guide.TrimEnd(), '',
@@ -118,7 +120,7 @@ function New-HoldAlert([string]$gen, [string]$published, [string]$failure, [stri
       '3. Menu Website > Publish Vinyl Site... - a new export clears the hold, and the site is live',
       '   about 3-4 minutes later. If anything is still refused, another email like this names it.'
   } else {
-    $subject = "vinylcurator.net publish FAILED (export $gen)"
+    $subject = "$siteName publish FAILED (export $gen)"
     $b += 'HOW TO FIX', "1. $open",
       '2. Read what the build said below. If it names something in the sheet, fix it there.',
       '   If it is a network or GitHub error, it usually clears by itself - just publish again.',
