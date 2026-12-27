@@ -561,6 +561,9 @@ h2 {
     margin-top: 3.5mm;
     font-size: 10pt;
   }
+  /* The web address on its own line under the signature, in sans like the
+     closing note's address: somebody may copy it off the paper. */
+  .print-thanks .pweb { display: block; font-family: var(--sans); font-size: 9.5pt; }
 
   .album-head { padding-top: 0; }
   .album-head h1 { font-size: 20pt; }
